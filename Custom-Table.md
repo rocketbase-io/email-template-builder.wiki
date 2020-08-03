@@ -1,5 +1,7 @@
 You can configure your custom tables since version 2.x. You need to provide a class that implements 
 
+![](https://github.com/rocketbase-io/email-template-builder/raw/master/assets/v2-mail-sample-table-custom.png)
+
 ## configuration
 ```java
 @Getter
