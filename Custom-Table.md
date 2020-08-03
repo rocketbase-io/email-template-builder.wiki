@@ -10,10 +10,8 @@ public static class CustomTable implements TableLine {
     List<List<Object>> headerRows = new ArrayList<>();
     List<List<Object>> itemRows = new ArrayList<>();
     List<List<Object>> footerRows = new ArrayList<>();
-
     @Getter(AccessLevel.PRIVATE)
     EmailTemplateBuilder.EmailTemplateConfigBuilder builder;
-
     private AtomicInteger posCounter = new AtomicInteger(1);
 
     public CustomTable(EmailTemplateBuilder.EmailTemplateConfigBuilder builder) {
@@ -60,7 +58,7 @@ public static class CustomTable implements TableLine {
     public List<ColumnConfig> getItem() {
         return Arrays.asList(new ColumnConfig().center(),
                 new ColumnConfig()
-                        .width(130),
+                        .width(90),
                 new ColumnConfig()
                         .lighter(),
                 new ColumnConfig()
