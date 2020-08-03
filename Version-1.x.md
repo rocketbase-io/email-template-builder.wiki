@@ -48,7 +48,7 @@ emailSender.send(message);
 
 ### preview HTML-Version
 
-![sample](assets/mail-sample.png)
+![sample](https://github.com/rocketbase-io/email-template-builder/raw/master/assets/v1-mail-sample.png)
 
 ### preview Text-Version
 
@@ -96,4 +96,4 @@ HtmlTextEmail htmlTextEmail = builder
 
 ### preview HTML-Version
 
-![sample-table](assets/mail-sample-table.png)
+![sample-table](https://github.com/rocketbase-io/email-template-builder/raw/master/assets/v1-mail-sample-table.png)
